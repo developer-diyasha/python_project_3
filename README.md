@@ -12,6 +12,7 @@ A command-line tool written in Python that generates strong, random passwords. Y
 - Strength rating for every password (Weak, Fair, Strong, Very strong)
 - Uses the `secrets` module, which is designed for security-sensitive randomness
 - Input validation, replay support and clean exit with Ctrl+C
+<img width="680" height="688" alt="image" src="https://github.com/user-attachments/assets/bcc34c77-360d-4870-b97f-d4ac15a095a3" />
 
 ## Requirements
 
